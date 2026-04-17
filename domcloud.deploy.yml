@@ -11,5 +11,4 @@ nginx:
       try_files: $uri $uri/ /index.php$is_args$args
 
 commands:
-  - cd public_html
   - composer install --no-dev --optimize-autoloader --no-interaction

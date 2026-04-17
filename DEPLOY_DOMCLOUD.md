@@ -7,22 +7,29 @@
 ## 2) Configuración de Deploy
 - En el panel: `Setup -> Deploy`.
 - Crea una tarea nueva y pega el contenido de `domcloud.deploy.yml`.
+- Si ya clonaste el proyecto desde URL Git, puedes usar `domcloud.deploy.git.yml` para actualizar con `git pull`.
+- No uses `cd public_html` en comandos: DomCloud ya ejecuta deploy dentro del repo clonado.
 
-## 3) Variables de entorno recomendadas
-Configura estas variables en tu sitio:
+## 3) Configurar `.env` en el servidor
+Para PHP en DomCloud, lo más práctico es usar un archivo `.env` en `public_html`:
 
-- `DB_HOST`
-- `DB_USER`
-- `DB_PASS`
-- `DB_NAME`
-- `APP_URL` (ej: `https://tudominio.com`)
-- `SMTP_HOST`
-- `SMTP_PORT`
-- `SMTP_USER`
-- `SMTP_PASS`
-- `SMTP_SECURE` (`tls` o `ssl`, según tu proveedor)
-- `MAIL_FROM_ADDRESS`
-- `MAIL_FROM_NAME`
+```bash
+cp .env.example .env
+nano .env
+```
+
+Valores mínimos para iniciar:
+
+- `APP_URL=https://tu-dominio`
+- `DB_HOST=localhost`
+- `DB_PORT=3306`
+- `DB_NAME=second_hand_quantity_goz_db` (o el nombre real creado por DomCloud)
+- `DB_USER=<usuario_mysql>`
+- `DB_PASS=<password_mysql>`
+- `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `SMTP_SECURE`
+- `MAIL_FROM_ADDRESS`, `MAIL_FROM_NAME`
+
+No subas `.env` al repositorio. Solo sube `.env.example`.
 
 ## 4) DNS y SSL
 - En DomCloud apunta tu dominio al sitio.
@@ -31,3 +38,8 @@ Configura estas variables en tu sitio:
 ## 5) Validación final
 - Probar `login`, `crear cuenta`, `crear proyecto`.
 - Probar envío de correo de confirmación/recuperación.
+
+## 6) Flujo recomendado con Git
+- Realiza cambios en local.
+- Ejecuta `git push` a tu rama principal.
+- En DomCloud corre la tarea con `domcloud.deploy.git.yml` para traer cambios y reinstalar dependencias.
