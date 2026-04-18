@@ -26,10 +26,15 @@ Valores mínimos para iniciar:
 - `DB_NAME=second_hand_quantity_goz_db` (o el nombre real creado por DomCloud)
 - `DB_USER=<usuario_mysql>`
 - `DB_PASS=<password_mysql>`
-- `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `SMTP_SECURE`
+- `SMTP_HOST=smtp.sendgrid.net`
+- `SMTP_PORT=587`
+- `SMTP_USER=apikey`
+- `SMTP_PASS=<SENDGRID_API_KEY>`
+- `SMTP_SECURE=tls`
 - `MAIL_FROM_ADDRESS`, `MAIL_FROM_NAME`
 
 No subas `.env` al repositorio. Solo sube `.env.example`.
+En SendGrid, `MAIL_FROM_ADDRESS` debe estar verificado (Single Sender o Domain Authentication).
 
 ## 4) DNS y SSL
 - En DomCloud apunta tu dominio al sitio.

@@ -76,13 +76,13 @@ class Email {
     private function configurarMailer(): PHPMailer {
         $mail = new PHPMailer(true);
         $mail->isSMTP();
-        $mail->Host = $this->getEnv('SMTP_HOST', 'smtp.mailtrap.io');
+        $mail->Host = $this->getEnv('SMTP_HOST', 'smtp.sendgrid.net');
         $mail->SMTPAuth = true;
-        $mail->Port = (int) $this->getEnv('SMTP_PORT', '2525');
-        $mail->Username = $this->getEnv('SMTP_USER', '');
+        $mail->Port = (int) $this->getEnv('SMTP_PORT', '587');
+        $mail->Username = $this->getEnv('SMTP_USER', 'apikey');
         $mail->Password = $this->getEnv('SMTP_PASS', '');
 
-        $smtpSecure = $this->getEnv('SMTP_SECURE', '');
+        $smtpSecure = $this->getEnv('SMTP_SECURE', 'tls');
         if ($smtpSecure !== '') {
             $mail->SMTPSecure = $smtpSecure;
         }

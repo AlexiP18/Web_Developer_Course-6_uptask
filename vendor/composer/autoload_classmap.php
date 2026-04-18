@@ -6,21 +6,5 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    'Classes\\Email' => $baseDir . '/classes/Email.php',
     'Composer\\InstalledVersions' => $vendorDir . '/composer/InstalledVersions.php',
-    'Controllers\\DashboardController' => $baseDir . '/controllers/DashboardController.php',
-    'Controllers\\LoginController' => $baseDir . '/controllers/LoginController.php',
-    'Controllers\\TareaController' => $baseDir . '/controllers/TareaController.php',
-    'MVC\\Router' => $baseDir . '/Router.php',
-    'Model\\ActiveRecord' => $baseDir . '/models/ActiveRecord.php',
-    'Model\\Proyecto' => $baseDir . '/models/Proyecto.php',
-    'Model\\Tarea' => $baseDir . '/models/Tarea.php',
-    'Model\\Usuario' => $baseDir . '/models/Usuario.php',
-    'PHPMailer\\PHPMailer\\DSNConfigurator' => $vendorDir . '/phpmailer/phpmailer/src/DSNConfigurator.php',
-    'PHPMailer\\PHPMailer\\Exception' => $vendorDir . '/phpmailer/phpmailer/src/Exception.php',
-    'PHPMailer\\PHPMailer\\OAuth' => $vendorDir . '/phpmailer/phpmailer/src/OAuth.php',
-    'PHPMailer\\PHPMailer\\OAuthTokenProvider' => $vendorDir . '/phpmailer/phpmailer/src/OAuthTokenProvider.php',
-    'PHPMailer\\PHPMailer\\PHPMailer' => $vendorDir . '/phpmailer/phpmailer/src/PHPMailer.php',
-    'PHPMailer\\PHPMailer\\POP3' => $vendorDir . '/phpmailer/phpmailer/src/POP3.php',
-    'PHPMailer\\PHPMailer\\SMTP' => $vendorDir . '/phpmailer/phpmailer/src/SMTP.php',
 );

@@ -47,23 +47,7 @@ class ComposerStaticInite424352353effb0dbac764b85c0755dc
     );
 
     public static $classMap = array (
-        'Classes\\Email' => __DIR__ . '/../..' . '/classes/Email.php',
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
-        'Controllers\\DashboardController' => __DIR__ . '/../..' . '/controllers/DashboardController.php',
-        'Controllers\\LoginController' => __DIR__ . '/../..' . '/controllers/LoginController.php',
-        'Controllers\\TareaController' => __DIR__ . '/../..' . '/controllers/TareaController.php',
-        'MVC\\Router' => __DIR__ . '/../..' . '/Router.php',
-        'Model\\ActiveRecord' => __DIR__ . '/../..' . '/models/ActiveRecord.php',
-        'Model\\Proyecto' => __DIR__ . '/../..' . '/models/Proyecto.php',
-        'Model\\Tarea' => __DIR__ . '/../..' . '/models/Tarea.php',
-        'Model\\Usuario' => __DIR__ . '/../..' . '/models/Usuario.php',
-        'PHPMailer\\PHPMailer\\DSNConfigurator' => __DIR__ . '/..' . '/phpmailer/phpmailer/src/DSNConfigurator.php',
-        'PHPMailer\\PHPMailer\\Exception' => __DIR__ . '/..' . '/phpmailer/phpmailer/src/Exception.php',
-        'PHPMailer\\PHPMailer\\OAuth' => __DIR__ . '/..' . '/phpmailer/phpmailer/src/OAuth.php',
-        'PHPMailer\\PHPMailer\\OAuthTokenProvider' => __DIR__ . '/..' . '/phpmailer/phpmailer/src/OAuthTokenProvider.php',
-        'PHPMailer\\PHPMailer\\PHPMailer' => __DIR__ . '/..' . '/phpmailer/phpmailer/src/PHPMailer.php',
-        'PHPMailer\\PHPMailer\\POP3' => __DIR__ . '/..' . '/phpmailer/phpmailer/src/POP3.php',
-        'PHPMailer\\PHPMailer\\SMTP' => __DIR__ . '/..' . '/phpmailer/phpmailer/src/SMTP.php',
     );
 
     public static function getInitializer(ClassLoader $loader)

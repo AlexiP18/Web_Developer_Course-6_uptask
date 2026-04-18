@@ -1,19 +1,19 @@
 <?php return array(
     'root' => array(
         'name' => 'codigoconjuan/up-task_mvc',
-        'pretty_version' => '1.0.0+no-version-set',
-        'version' => '1.0.0.0',
-        'reference' => null,
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'reference' => '6dbec05dfe7e040c9920be847715dfebffbdf66b',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
-        'dev' => false,
+        'dev' => true,
     ),
     'versions' => array(
         'codigoconjuan/up-task_mvc' => array(
-            'pretty_version' => '1.0.0+no-version-set',
-            'version' => '1.0.0.0',
-            'reference' => null,
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'reference' => '6dbec05dfe7e040c9920be847715dfebffbdf66b',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

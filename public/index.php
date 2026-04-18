@@ -1,5 +1,13 @@
 <?php 
 
+if (PHP_SAPI === 'cli-server') {
+    $requestedPath = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
+    $staticFile = __DIR__ . ($requestedPath ?: '/');
+    if (is_file($staticFile)) {
+        return false;
+    }
+}
+
 require_once __DIR__ . '/../includes/app.php';
 
 use MVC\Router;

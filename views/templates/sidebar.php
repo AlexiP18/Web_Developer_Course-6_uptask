@@ -3,7 +3,7 @@
         <h2>UpTask</h2>
 
         <div class="cerrar-menu">
-            <img id="cerrar-menu" src="build/img/cerrar.svg" alt="imagen cerrar menu">
+            <img id="cerrar-menu" src="/build/img/cerrar.svg" alt="imagen cerrar menu">
         </div>
     </div>
     
